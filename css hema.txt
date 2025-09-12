@@ -1,0 +1,170 @@
+/* Portfolio CSS for Freelancers */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f8f8f8;
+  color: #222;
+}
+
+.header {
+  background: linear-gradient(90deg, #6a89cc, #38a1db);
+  color: #fff;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+.header p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+  padding: 15px 0;
+}
+
+.nav a {
+  color: #38a1db;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: #6a89cc;
+}
+
+.main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #38a1db;
+  border-bottom: 2px solid #38a1db20;
+  display: inline-block;
+  margin-bottom: 25px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.portfolio-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 24px 16px;
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+
+.portfolio-card:hover {
+  box-shadow: 0 6px 18px rgba(38,161,219,0.15);
+}
+
+.portfolio-card img {
+  max-width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.portfolio-card h3 {
+  margin: 16px 0 10px 0;
+  color: #6a89cc;
+  font-size: 1.2rem;
+}
+
+.portfolio-card p {
+  color: #555;
+  font-size: 1rem;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.skill-item {
+  background: #38a1db10;
+  color: #38a1db;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.contact-section {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 30px 16px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.contact-section h2 {
+  color: #38a1db;
+  margin-bottom: 12px;
+}
+
+.contact-section a {
+  display: inline-block;
+  color: #fff;
+  background: linear-gradient(90deg, #38a1db, #6a89cc);
+  padding: 10px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: background 0.2s;
+  margin-top: 8px;
+}
+
+.contact-section a:hover {
+  background: linear-gradient(90deg, #6a89cc, #38a1db);
+}
+
+.footer {
+  text-align: center;
+  padding: 18px 0;
+  color: #888;
+  font-size: 0.95rem;
+  background: #fafafa;
+  margin-top: 60px;
+  border-top: 1px solid #eee;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+  .main {
+    padding: 0 8px;
+  }
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
